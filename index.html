@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Warming Invitation</title>
+  <!-- ===== MINIMAL CSS (only for basic presentation) ===== -->
+  <style>
+    /* very few properties – keeps the college requirement */
+    body {
+      background-color: #fef6ed;  /* warm light cream/peach */
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+      margin: 2rem 1rem;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      max-width: 850px;
+      background-color: #fffbf7;
+      padding: 2rem 2rem 1.5rem;
+      border-radius: 28px;         /* soft rounded corners – still minimal */
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+      border: 1px solid #f0e2d4;
+      text-align: center;
+    }
+    hr {
+      border: 1px solid #eeddcc;
+      width: 70%;
+      margin: 1.6rem auto;
+    }
+    h1 {
+      color: #8b5a3a;
+      font-size: 2.6rem;
+      margin: 0.2rem 0 0.1rem;
+      letter-spacing: 1px;
+    }
+    h2 {
+      color: #7a4f32;
+      font-weight: 400;
+      border-bottom: 2px dotted #decbb8;
+      display: inline-block;
+      padding-bottom: 0.2rem;
+      margin-top: 1.5rem;
+    }
+    .welcome-text {
+      font-size: 1.1rem;
+      color: #3e2c1f;
+    }
+    table {
+      margin: 1rem auto;
+      background: #fcf7f1;
+      border-collapse: collapse;
+      width: 80%;
+    }
+    th, td {
+      padding: 10px 14px;
+      border: 1px solid #dac9b8;
+    }
+    th {
+      background-color: #f2e4d8;
+      font-weight: 600;
+      color: #4d3423;
+    }
+    ul, ol {
+      display: inline-block;
+      text-align: left;
+      background: #fcf6f0;
+      padding: 0.8rem 2rem 0.8rem 2.8rem;
+      border-radius: 30px;
+      border: 1px solid #e7d6c6;
+    }
+    li {
+      padding: 4px 0;
+      font-size: 1.02rem;
+    }
+    .special-msg {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #6b3f28;
+      background: #f9efe7;
+      display: inline-block;
+      padding: 0.3rem 1.6rem;
+      border-radius: 40px;
+      margin: 0.2rem 0;
+    }
+    .family {
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: #4d2e1b;
+    }
+    .contact {
+      background: #f8eee7;
+      padding: 0.4rem 0.8rem;
+      border-radius: 40px;
+      display: inline-block;
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 1.8rem;
+      color: #6b5543;
+      font-size: 0.95rem;
+      border-top: 1px solid #e6d5c4;
+      padding-top: 1rem;
+    }
+    /* preserve table alignment */
+    .center {
+      text-align: center;
+    }
+    img {
+      border-radius: 20px;
+      border: 2px solid #ecdccd;
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <!-- ========== 1. MAIN HEADING ========== -->
+  <h1>🏠 HOUSE WARMING CEREMONY ✨</h1>
+  <p style="font-size: 0.95rem; color: #b28b70;">🪔 <i>new beginnings</i> 🌸</p>
+
+  <hr>
+
+  <!-- ========== 2. WELCOME / INVITATION MESSAGE ========== -->
+  <p class="welcome-text"><strong>With immense joy and happiness</strong></p>
+  <p class="welcome-text">We cordially invite you and your family to grace the auspicious occasion of our</p>
+  <h1 style="font-size: 2.2rem; margin: 0.2rem 0;">🏡 HOUSE WARMING</h1>
+  <p style="font-size: 1.1rem;">Celebrating the beginning of a new chapter in our new home.</p>
+
+  <hr>
+
+  <!-- ========== 3. HOUSE IMAGE ========== -->
+  <!-- image from images/house.jpg – if missing, alt text shows -->
+  <img src="house.jpg" alt="Our New Home" width="400" style="width:80%; max-width:400px;">
+
+  <hr>
+
+  <!-- ========== 4. EVENT DETAILS (TABLE) ========== -->
+  <h2>📅 EVENT DETAILS</h2>
+  <table border="1" cellpadding="8" cellspacing="2">
+    <tr><th>Date</th><td>10 August 2026</td></tr>
+    <tr><th>Day</th><td>Monday</td></tr>
+    <tr><th>Time</th><td>9:00 AM onwards</td></tr>
+    <tr><th>Venue</th><td>Our New Home, Chennai</td></tr>
+  </table>
+
+  <hr>
+
+  <!-- ========== 5. CEREMONY PROGRAM (unordered list) ========== -->
+  <h2>📋 CEREMONY PROGRAM</h2>
+  <ul>
+    <li><strong>Ganapathi Homam</strong> – 9:00 AM</li>
+    <li><strong>House Warming Ceremony</strong> – 10:00 AM</li>
+    <li><strong>Traditional Pooja</strong> – 11:15 AM</li>
+    <li><strong>Breakfast</strong> – 12:30 PM</li>
+    <li><strong>Family Gathering</strong> – 1:30 PM onwards</li>
+  </ul>
+
+  <hr>
+
+  <!-- ========== 6. SPECIAL MESSAGE ========== -->
+  <div class="special-msg">
+    ✨ “Your presence and blessings will make this special occasion even more memorable.” ✨
+  </div>
+
+  <hr>
+
+  <!-- ========== 7. INVITATION FROM FAMILY ========== -->
+  <p class="family">With Love,<br><strong>Prawin &amp; Family</strong></p>
+  <p style="font-size: 1.05rem;">We look forward to celebrating this beautiful moment with you.</p>
+
+  <hr>
+
+  <!-- ========== 8. CONTACT INFORMATION ========== -->
+  <h2 style="border-bottom: none; margin-bottom: 0.2rem;">📞 CONTACT</h2>
+  <div class="contact">
+    <strong>Phone:</strong> +91 9677074840 &nbsp;|&nbsp; <strong>Location:</strong> Chennai, Tamil Nadu
+  </div>
+
+  <hr>
+
+  <!-- ========== 9. FOOTER ========== -->
+  <footer>
+    Thank you for being a part of our special day. 🙏
+  </footer>
+
+  <!-- =========================================== -->
+  <!-- minimal HTML concepts demonstrated: 
+       doctype, html, head, title, meta, body,
+       h1,h2,h3(p), p, br, hr, img, table, tr, th, td,
+       ul, strong, em, semantic card, etc.        -->
+</div>
+</body>
+</html>
